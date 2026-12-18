@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+.streamlit/
+*.sqlite*
+*.db
+*.pem
+*.key
+backups/
+selection/
+results/
